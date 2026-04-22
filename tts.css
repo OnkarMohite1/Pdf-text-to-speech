@@ -1,0 +1,14 @@
+body {
+  background: #eef2f7;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 850px;
+  margin-top: 40px;
+}
+
+textarea {
+  height: 250px;
+  resize: none;
+}
